@@ -1,12 +1,18 @@
 # Ketankumar Singh
 
-**Senior .NET Engineer · Azure Integration · API Security**  
+**Senior .NET Engineer · Azure Integration · Forward Deployed Engineering**  
 Mumbai, India · Available immediately · [Connect on LinkedIn](https://www.linkedin.com/in/ketankumar-singh-aa731a156/)
 
 I build APIs and workflows for financial services, insurance and government teams. As an Assistant Manager at Motilal Oswal, I tuned SQL Server queries to cut advisor dashboard load time **from five minutes to 90 seconds**, a 70% reduction.
 
-**18 projects · 190 local checks**  
+**19 projects · 214 local checks**  
 [Core architecture guide · 8 scenarios across the first 5 projects →](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction/blob/main/PORTFOLIO.md)
+
+## Forward deployed engineering · Fieldwork
+
+[Try three business workflows](https://singhketankumar.github.io/fde-workflow-lab/) · [Read the discovery questions and pilot plan](https://github.com/SinghKetanKumar/fde-workflow-lab) · [24 decision tests](https://github.com/SinghKetanKumar/fde-workflow-lab/blob/main/decisions.test.js)
+
+When should automation hand a case back to a person? Change a supplier’s data access, flag a duplicate invoice or give a CRM ticket two conflicting requests. Each example shows who takes over and why.
 
 ## Featured project · CivicFlow
 
