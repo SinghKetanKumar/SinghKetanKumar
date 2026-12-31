@@ -5,7 +5,7 @@ Mumbai, India · Available immediately · [Connect on LinkedIn](https://www.link
 
 I build APIs and workflows for financial services, insurance and government teams. As an Assistant Manager at Motilal Oswal, I tuned SQL Server queries to cut advisor dashboard load time **from five minutes to 90 seconds**, a 70% reduction.
 
-**7 projects · 111 local checks**  
+**17 projects · 171 local checks**  
 [Core architecture guide · 8 scenarios across the first 5 projects →](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction/blob/main/PORTFOLIO.md)
 
 ## Engineering portfolio
@@ -21,6 +21,18 @@ These independent projects use synthetic data. Each starts with a business probl
 | A team migrates from Consumption to Standard? | [Logic Apps migration](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction) | Compare workflow contracts and review the cutover plan. |
 | A caller cannot wait for audit logging? | [Asynchronous audit](https://github.com/SinghKetanKumar/azure-apim-logic-apps-async-audit) | Transform XML at the gateway and separate acceptance from completion. |
 | Two partners request different shipping options? | [APIM catalogue gateway](https://github.com/SinghKetanKumar/azure-apim-catalog-gateway) | Check token claims before cache lookup and investigate gateway timeouts. |
+
+## Ten runnable design labs
+
+Each lab includes a proposed Azure architecture, a Node.js implementation and six local tests. Run `node --test index.test.mjs` in any lab. The examples use synthetic data and run offline.
+
+| Design decision | Explore the code |
+| --- | --- |
+| Protect batch and streaming data from partial processing | [Blob manifest validation](https://github.com/SinghKetanKumar/azure-blob-manifest-gate) · [Event Hubs checkpoints](https://github.com/SinghKetanKumar/azure-event-hubs-checkpoint) |
+| Decide when a human must authorize an action | [Durable approvals](https://github.com/SinghKetanKumar/azure-durable-approval-clock) · [AI action review](https://github.com/SinghKetanKumar/azure-agent-action-review) |
+| Preserve client compatibility and avoid lost updates | [APIM contract changes](https://github.com/SinghKetanKumar/azure-apim-contract-review) · [Cosmos DB edits](https://github.com/SinghKetanKumar/azure-cosmos-edit-conflicts) |
+| Classify uncertain writes and verify settlement amounts | [Logic Apps triage](https://github.com/SinghKetanKumar/azure-logic-apps-failure-triage) · [Settlement matching](https://github.com/SinghKetanKumar/azure-settlement-matcher) |
+| Check private connectivity evidence and evaluate a rollout | [Private Function readiness](https://github.com/SinghKetanKumar/azure-functions-private-readiness) · [Canary analysis](https://github.com/SinghKetanKumar/azure-monitor-canary-gate) |
 
 ## Work with business teams
 
