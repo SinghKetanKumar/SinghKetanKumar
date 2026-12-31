@@ -1,12 +1,19 @@
 # Ketankumar Singh
 
-**Senior .NET Engineer · Azure Integration · Forward Deployed Engineering**  
+**Senior Software Engineer · Ex-Assistant Manager · .NET, Azure Integration & AI FDE**  
 Mumbai, India · Available immediately · [Connect on LinkedIn](https://www.linkedin.com/in/ketankumar-singh-aa731a156/)
 
 I build APIs and workflows for financial services, insurance and government teams. As an Assistant Manager at Motilal Oswal, I tuned SQL Server queries to cut advisor dashboard load time **from five minutes to 90 seconds**, a 70% reduction.
 
-**21 projects · 235 local checks**  
+**23 projects · 256 local checks**  
 [Core architecture guide · 8 scenarios across the first 5 projects →](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction/blob/main/PORTFOLIO.md)
+
+## Technical leadership & system design
+
+I’m interested in technical lead and engineering management roles. My experience includes mentoring junior developers, reviewing code and working with QA on release readiness. These independent projects show how I approach two team decisions.
+
+- [Should a payment release proceed?](https://github.com/SinghKetanKumar/mern-release-review) React, Express, Node.js and an optional MongoDB store. Two reviewers can open the same decision, but a stale save gets a conflict instead of overwriting the latest review.
+- [What can the team commit to?](https://github.com/SinghKetanKumar/vue-sprint-capacity) Vue.js sprint planning. Change the support reserve or available staffing and see what slips, which dependencies block work and where capacity remains.
 
 ## Forward deployed engineering · Fieldwork
 
