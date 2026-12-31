@@ -5,7 +5,8 @@ Mumbai, India · Available immediately · [Connect on LinkedIn](https://www.link
 
 I build APIs and workflows for financial services, insurance and government teams. As an Assistant Manager at Motilal Oswal, I tuned SQL Server queries to cut advisor dashboard load time **from five minutes to 90 seconds**, a 70% reduction.
 
-[Explore 8 architecture scenarios and 80 local checks →](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction/blob/main/PORTFOLIO.md)
+**7 projects · 111 local checks**  
+[Core architecture guide · 8 scenarios across the first 5 projects →](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction/blob/main/PORTFOLIO.md)
 
 ## Engineering portfolio
 
@@ -13,6 +14,8 @@ These independent projects use synthetic data. Each starts with a business probl
 
 | What happens when… | Implementation | What to inspect |
 | --- | --- | --- |
+| ERP capacity drops while CRM is healthy? | [Hybrid integration](https://github.com/SinghKetanKumar/azure-hybrid-integration-resilience) | Isolate a slow partner and calculate how long 12,000 queued events take to drain. [14 checks](https://github.com/SinghKetanKumar/azure-hybrid-integration-resilience/blob/main/TEST-RESULTS.txt) |
+| An audit file is missing or SAP stops responding? | [Workflow reconciliation](https://github.com/SinghKetanKumar/azure-workflow-reconciliation) | Distinguish a delayed receipt from a missing write before replay. [17 checks](https://github.com/SinghKetanKumar/azure-workflow-reconciliation/blob/main/TEST-RESULTS.txt) |
 | A payment succeeds but the response is lost? | [Checkout recovery](https://github.com/SinghKetanKumar/transactional-outbox-recovery) | Replay a charge and recover a refund without duplicating either operation. |
 | One courier falls behind? | [Service Bus routing](https://github.com/SinghKetanKumar/azure-service-bus-dispatch-router) | Isolate consumers, preserve order and plan for backlog recovery. |
 | A team migrates from Consumption to Standard? | [Logic Apps migration](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction) | Compare workflow contracts and review the cutover plan. |
