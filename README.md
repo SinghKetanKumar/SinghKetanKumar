@@ -5,7 +5,7 @@ Mumbai, India · Available immediately · [Connect on LinkedIn](https://www.link
 
 I build APIs and workflows for financial services, insurance and government teams. As an Assistant Manager at Motilal Oswal, I tuned SQL Server queries to cut advisor dashboard load time **from five minutes to 90 seconds**, a 70% reduction.
 
-**19 projects · 214 local checks**  
+**21 projects · 235 local checks**  
 [Core architecture guide · 8 scenarios across the first 5 projects →](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction/blob/main/PORTFOLIO.md)
 
 ## Forward deployed engineering · Fieldwork
@@ -13,6 +13,13 @@ I build APIs and workflows for financial services, insurance and government team
 [Try three business workflows](https://singhketankumar.github.io/fde-workflow-lab/) · [Read the discovery questions and pilot plan](https://github.com/SinghKetanKumar/fde-workflow-lab) · [24 decision tests](https://github.com/SinghKetanKumar/fde-workflow-lab/blob/main/decisions.test.js)
 
 When should automation hand a case back to a person? Change a supplier’s data access, flag a duplicate invoice or give a CRM ticket two conflicting requests. Each example shows who takes over and why.
+
+## Azure data engineering
+
+| Business question | Implementation | Verification |
+|---|---|---|
+| [Can finance report a settlement batch after a partial copy?](https://github.com/SinghKetanKumar/adf-settlement-reconciliation) | Azure Data Factory and Azure SQL reconcile captures and refunds before advancing the reporting checkpoint. | 12 offline checks |
+| [Can a late event reopen a closed insurance claim?](https://github.com/SinghKetanKumar/databricks-claims-lakehouse) | Azure Databricks notebook with PySpark and Delta Lake. Conflicting revisions go to quarantine before reserve totals are calculated. | 9 local Spark tests |
 
 ## Featured project · CivicFlow
 
