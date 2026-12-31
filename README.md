@@ -1,0 +1,32 @@
+# Ketankumar Singh
+
+**Senior .NET Engineer · Azure Integration · API Security**  
+Mumbai, India · Available immediately · [Connect on LinkedIn](https://www.linkedin.com/in/ketankumar-singh-aa731a156/)
+
+I build APIs and workflows for financial services, insurance and government teams. As an Assistant Manager at Motilal Oswal, I tuned SQL Server queries to cut advisor dashboard load time **from five minutes to 90 seconds**, a 70% reduction.
+
+[Explore 8 architecture scenarios and 80 local checks →](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction/blob/main/PORTFOLIO.md)
+
+## Engineering portfolio
+
+These independent projects use synthetic data. Each starts with a business problem and shows how the system handles failure.
+
+| What happens when… | Implementation | What to inspect |
+| --- | --- | --- |
+| A payment succeeds but the response is lost? | [Checkout recovery](https://github.com/SinghKetanKumar/transactional-outbox-recovery) | Replay a charge and recover a refund without duplicating either operation. |
+| One courier falls behind? | [Service Bus routing](https://github.com/SinghKetanKumar/azure-service-bus-dispatch-router) | Isolate consumers, preserve order and plan for backlog recovery. |
+| A team migrates from Consumption to Standard? | [Logic Apps migration](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction) | Compare workflow contracts and review the cutover plan. |
+| A caller cannot wait for audit logging? | [Asynchronous audit](https://github.com/SinghKetanKumar/azure-apim-logic-apps-async-audit) | Transform XML at the gateway and separate acceptance from completion. |
+| Two partners request different shipping options? | [APIM catalogue gateway](https://github.com/SinghKetanKumar/azure-apim-catalog-gateway) | Check token claims before cache lookup and investigate gateway timeouts. |
+
+## Work with business teams
+
+- **Financial services** — Integrated portfolio and bond APIs and built Vertex AI agents that retrieve information for advisors inside their CRM.
+- **Government services** — Built pension sign-in and digital life certificate APIs with OTP expiry, retry controls and token refresh.
+- **Insurance** — Developed policy endorsement APIs, reviewed code and mentored junior engineers at Clover Infotech.
+
+**Core tools**  C# · ASP.NET Core · Angular · SQL Server · PostgreSQL · Azure Functions · Logic Apps · Service Bus · API Management
+
+**Microsoft Certified**  Azure Fundamentals (AZ-900) · Azure Data Fundamentals (DP-900)
+
+I’m open to senior .NET, Azure Integration Lead, Technical Lead and Forward Deployed Engineer roles across India and remotely. [Message me on LinkedIn](https://www.linkedin.com/in/ketankumar-singh-aa731a156/) · [View my QTrip frontend demo](https://qtripstatic-ketankumar.vercel.app)
