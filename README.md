@@ -5,8 +5,18 @@ Mumbai, India · Available immediately · [Connect on LinkedIn](https://www.link
 
 I build APIs and workflows for financial services, insurance and government teams. As an Assistant Manager at Motilal Oswal, I tuned SQL Server queries to cut advisor dashboard load time **from five minutes to 90 seconds**, a 70% reduction.
 
-**17 projects · 171 local checks**  
+**18 projects · 190 local checks**  
 [Core architecture guide · 8 scenarios across the first 5 projects →](https://github.com/SinghKetanKumar/AzureHTTPTrigerFunction/blob/main/PORTFOLIO.md)
+
+## Featured project · CivicFlow
+
+[Try the scrutiny desk](https://singhketankumar.github.io/civicflow-department-scrutiny/) · [Explore the architecture](https://github.com/SinghKetanKumar/civicflow-department-scrutiny) · [See the test results](https://github.com/SinghKetanKumar/civicflow-department-scrutiny/blob/main/TEST-RESULTS.txt)
+
+Return a sample income certificate application for missing evidence, resubmit it and trace the decision in the message outbox. Switch between Revenue, Skill, GSD and SWR to compare review checklists.
+
+The browser demo uses synthetic records. The local Node.js service saves each decision and its outgoing messages together in SQLite. Kafka records the audit trail, Azure Service Bus routes department work and RabbitMQ carries notifications when connected.
+
+[![CivicFlow department queues and review panel](https://github.com/SinghKetanKumar/civicflow-department-scrutiny/blob/main/preview.png?raw=true)](https://singhketankumar.github.io/civicflow-department-scrutiny/)
 
 ## Engineering portfolio
 
